@@ -6,12 +6,8 @@ app = Flask(__name__)
 @app.route('/') 
 def index():
     images = [
-        url_for('static', filename='gifs/cat1.gif'),
-        url_for('static', filename='gifs/cat2.gif'),
-        url_for('static', filename='gifs/cat3.gif'),
-        url_for('static', filename='gifs/cat4.gif'),
-        url_for('static', filename='gifs/cat5.gif'),
-        url_for('static', filename='gifs/cat6.gif')
+        "https://i.pinimg.com/originals/ea/8b/13/ea8b137fbc46bea2f12cc9087e57053d.gif",
+        "https://media.tenor.com/13MO7LUAShwAAAAM/fadding-cat.gif",
     ]
     url = random.choice(images)
     return render_template('index.html', url=url)
